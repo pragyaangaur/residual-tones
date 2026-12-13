@@ -6,7 +6,7 @@ authors:
     given-names: Pragyaan
 date-released: 2026-10-04
 license: MIT
-repository-code: "https://github.com/pragyaangaur/Residual-Tones"
+repository-code: "https://github.com/pragyaangaur/residual-tones"
 keywords:
   - interpretability
   - activation steering

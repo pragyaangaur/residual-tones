@@ -1,4 +1,4 @@
-"""Residual-stream steering for the 4-bit MLX model. Copied from justthink/backend_mlx.py in Just Think (github.com/pragyaangaur/Just-Think) so that this repository stands alone. The original notes follow.
+"""Residual-stream steering for the 4-bit MLX model. Copied from justthink/backend_mlx.py in Just Think (github.com/pragyaangaur/just-think) so that this repository stands alone. The original notes follow.
 
 MLX backend for Apple silicon: a 4-bit model with a steering hook and lockstep batches.
 

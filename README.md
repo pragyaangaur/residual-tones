@@ -113,7 +113,7 @@ The loop ran once per configuration, with 8 rounds for each of 10 targets, and a
 
 ## Credits
 
-The emotion directions come from the [Pain Axis release](https://github.com/valen-research/Pain-axis) by Tagliabue, Dung and Berg. The models are Qwen 2.5 7B Instruct and Qwen2-Audio 7B Instruct by the Qwen team, in the 4-bit MLX conversions from mlx-community. The soundfont is [GeneralUser GS](https://github.com/mrbumpy409/GeneralUser-GS) by S. Christian Collins. This is a side project of [Just Think](https://github.com/pragyaangaur/Just-Think), which runs Wilson's boredom and self-shock study on the same model, and it sits next to [Crossfire](https://github.com/pragyaangaur/Zap-Or-Deal).
+The emotion directions come from the [Pain Axis release](https://github.com/valen-research/Pain-axis) by Tagliabue, Dung and Berg. The models are Qwen 2.5 7B Instruct and Qwen2-Audio 7B Instruct by the Qwen team, in the 4-bit MLX conversions from mlx-community. The soundfont is [GeneralUser GS](https://github.com/mrbumpy409/GeneralUser-GS) by S. Christian Collins. This is a side project of [Just Think](https://github.com/pragyaangaur/just-think), which runs Wilson's boredom and self-shock study on the same model, and it sits next to [Crossfire](https://github.com/pragyaangaur/zap-or-deal).
 
 ## Licence
 
